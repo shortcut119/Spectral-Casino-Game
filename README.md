@@ -32,6 +32,3 @@ Solana, Polygon, BNB integration
 ### GameFi + AI
 
     - Level enchanging
-## Contact
-- [telegram](https://t.me/roswellecho)
-- [twitter](https://x.com/roswellyecho)
